@@ -20,7 +20,7 @@ static const char *TAG = "WIFI_SERVICE";
 
 // 修改为你自己的Wi-Fi名称和密码
 #define WIFI_SSID       "wifiname"
-#define WIFI_PASSWORD   "pwd"
+#define WIFI_PASSWORD   "pwdceshi"
 
 #define WIFI_RETRY_MS   3000
 
