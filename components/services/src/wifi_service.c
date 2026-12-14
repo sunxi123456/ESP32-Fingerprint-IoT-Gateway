@@ -19,8 +19,8 @@ static const char *TAG = "WIFI_SERVICE";
 // ==================== Wi-Fi配置 ====================
 
 // 修改为你自己的Wi-Fi名称和密码
-#define WIFI_SSID       "IPCE616"
-#define WIFI_PASSWORD   "zust_616"
+#define WIFI_SSID       "wifiname"
+#define WIFI_PASSWORD   "pwd"
 
 #define WIFI_RETRY_MS   3000
 
